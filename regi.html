@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moontails By Anjali - Pet Boarding Registration</title>
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #4a3aff;
+            --primary-light: #7c72ff;
+            --dark-luxury: #1e1b4b;
+            --secondary: #ff6b6b;
+            --bg: #fdfcfe;
+            --card-bg: #ffffff;
+            --text: #2d3142;
+            --text-light: #9095a9;
+            --whatsapp: #25d366;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Plus Jakarta Sans', sans-serif; }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding-bottom: 60px;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cpath d='M30 16c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm9 4c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm-18 0c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm9 8c3.3 0 6-2.7 6-6s-2.7-6-6-6-6 2.7-6 6 2.7 6 6 6z' fill='%234a3aff' fill-opacity='0.02'/%3E%3C/svg%3E");
+        }
+
+        header {
+            background: linear-gradient(135deg, rgba(30, 27, 75, 0.9), rgba(74, 58, 255, 0.85)), 
+                        url('https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&q=80&w=1200');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 5rem 1rem;
+            text-align: center;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+            box-shadow: 0 10px 30px rgba(74, 58, 255, 0.15);
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            letter-spacing: 1px;
+        }
+
+        main {
+            max-width: 600px;
+            margin: -3rem auto 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .form-container {
+            background: var(--card-bg);
+            padding: 2.5rem 2rem;
+            border-radius: 32px;
+            box-shadow: 0 20px 40px rgba(30, 27, 75, 0.06);
+            border: 1px solid rgba(74, 58, 255, 0.05);
+        }
+
+        .form-pet-banner {
+            width: 100%;
+            height: 180px;
+            border-radius: 20px;
+            object-fit: cover;
+            margin-bottom: 2rem;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 0.5rem;
+            color: var(--dark-luxury);
+            font-size: 1.8rem;
+            text-align: center;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: var(--text-light);
+            font-size: 0.9rem;
+            margin-bottom: 2rem;
+        }
+
+        .form-group { margin-bottom: 1.4rem; }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            font-size: 0.85rem;
+            color: var(--text);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 0.85rem 1rem;
+            border: 1.5px solid #eef0f6;
+            border-radius: 14px;
+            font-size: 0.95rem;
+            background-color: #fafbfe;
+            color: var(--text);
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-light);
+            background-color: #fff;
+            box-shadow: 0 0 0 4px rgba(74, 58, 255, 0.06);
+        }
+
+        button.btn-submit {
+            width: 100%;
+            padding: 1rem;
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            color: white;
+            border: none;
+            border-radius: 14px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.25);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+        }
+
+        button.btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 24px rgba(37, 211, 102, 0.35);
+        }
+
+        button.btn-submit svg {
+            width: 20px;
+            height: 20px;
+            fill: white;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            color: var(--text-light);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Moontails Sanctuary</h1>
+        <p>Premium Home Boarding Registration & Booking Request</p>
+    </header>
+
+    <main>
+        <section class="form-container">
+            <img class="form-pet-banner" src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&q=80&w=600" alt="Happy Pets Portfolio">
+            <h2>Boarding Registration</h2>
+            <p class="subtitle">Please provide your details below. Submitting will send your request directly to Anjali via WhatsApp.</p>
+            
+            <form id="client-registration-form">
+                <div class="form-group">
+                    <label for="ownerName">Your Full Name</label>
+                    <input type="text" id="ownerName" placeholder="e.g., Devendra Singh" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="petName">Pet Name & Breed</label>
+                    <input type="text" id="petName" placeholder="e.g., Rocky (Pug)" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="stayNights">Stay Duration (Number of Nights)</label>
+                    <input type="number" id="stayNights" min="1" placeholder="e.g., 5" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="vaxStatus">Vaccination Status</label>
+                    <select id="vaxStatus" required>
+                        <option value="Fully Certified & Up to date">Fully Certified & Up to date</option>
+                        <option value="Pending/Awaiting Records">Pending / Awaiting Records</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="specialNotes">Special Care / Diet Notes (Optional)</label>
+                    <textarea id="specialNotes" rows="3" placeholder="e.g., Needs meals twice a day, friendly with cats..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.89 9.884-.001 2.225.618 3.891 1.746 5.634l-.999 3.648 3.743-.981zm11.387-5.464c-.301-.15-1.781-.879-2.056-.979-.275-.1-.475-.15-.675.15-.2.3-.775 1.004-.95 1.204-.175.2-.35.226-.65.076-1.03-.519-1.761-.958-2.454-2.144-.171-.294.171-.274.49-.913.075-.15.038-.281-.019-.381-.056-.1-.475-1.144-.65-1.569-.171-.413-.344-.356-.475-.362-.122-.005-.263-.006-.404-.006s-.371.053-.565.263c-.194.211-.741.724-.741 1.767s.758 2.047.864 2.188c.106.141 1.492 2.278 3.614 3.197.505.218.899.349 1.206.446.508.162.97.139 1.336.085.407-.061 1.781-.729 2.031-1.433.25-.704.25-1.306.175-1.433-.075-.127-.275-.202-.575-.352z"/></svg>
+                    Submit Registration
+                </button>
+            </form>
+        </section>
+
+        <footer>
+            <p>Moontails By Anjali &copy; 2026</p>
+        </footer>
+    </main>
+
+    <script>
+        // Enter Anjali's WhatsApp business number below (with country code, no spaces or + sign)
+        const WHATSAPP_NUMBER = "918830576730"; 
+
+        document.getElementById('client-registration-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Get form inputs
+            const owner = document.getElementById('ownerName').value;
+            const pet = document.getElementById('petName').value;
+            const nights = document.getElementById('stayNights').value;
+            const vax = document.getElementById('vaxStatus').value;
+            const notes = document.getElementById('specialNotes').value || "None";
+
+            // Construct WhatsApp Message Text
+            const message = `Hello Anjali, I would like to register my pet at Moontails!%0A%0A` +
+                            `🐾 *Pet Name & Breed:* ${pet}%0A` +
+                            `👤 *Owner Name:* ${owner}%0A` +
+                            `🌙 *Stay Duration:* ${nights} Nights%0A` +
+                            `🛡️ *Vaccination Status:* ${vax}%0A` +
+                            `📝 *Special Notes:* ${notes}`;
+
+            // Create WhatsApp API Link
+            const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
+
+            // Open message in a new browser tab instantly
+            window.open(whatsappUrl, '_blank');
+        });
+    </script>
+</body>
+</html>
